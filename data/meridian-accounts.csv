@@ -1,0 +1,6 @@
+SafeName,PlatformId,Address,UserName
+MER-T0-DomainAdmins,MER-WinDomain-T0,meridian.lab,adm-mchen
+MER-T1-ServiceAccounts,WindowsDomainLDAP,meridian.lab,svc-backup
+MER-T1-ServiceAccounts,WindowsDomainLDAP,meridian.lab,svc-reporting
+MER-T1-ServiceAccounts,WindowsDomainLDAP,meridian.lab,svc-webapp
+MER-PAM-ReconcileAccounts,WindowsDomainLDAP,meridian.lab,svc-cpm-reconcile

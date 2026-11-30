@@ -1,0 +1,6 @@
+SafeName,Description,VersionsRetention
+MER-T0-DomainAdmins,Tier 0 - domain admin accounts. Dual control.,5
+MER-T1-WinServers-Local,Tier 1 - local Administrator on Windows member servers,5
+MER-T1-Linux-Root,Tier 1 - root and sudo accounts on Linux servers,5
+MER-T1-ServiceAccounts,Tier 1 - application service accounts,5
+MER-PAM-ReconcileAccounts,PAM - CPM reconcile accounts. PAM admins only.,5

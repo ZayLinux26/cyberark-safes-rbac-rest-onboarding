@@ -1,0 +1,16 @@
+SafeName,Group,Role
+MER-T0-DomainAdmins,CA-PAM-Admins,Manager
+MER-T0-DomainAdmins,CA-T0-ADAdmins,UserWithApproval
+MER-T0-DomainAdmins,CA-T0-Approvers,Approver
+MER-T0-DomainAdmins,CA-Auditors,Auditor
+MER-T1-WinServers-Local,CA-PAM-Admins,Manager
+MER-T1-WinServers-Local,CA-T1-WinOps,User
+MER-T1-WinServers-Local,CA-Auditors,Auditor
+MER-T1-Linux-Root,CA-PAM-Admins,Manager
+MER-T1-Linux-Root,CA-T1-LinuxOps,User
+MER-T1-Linux-Root,CA-Auditors,Auditor
+MER-T1-ServiceAccounts,CA-PAM-Admins,Manager
+MER-T1-ServiceAccounts,CA-T1-AppOwners,User
+MER-T1-ServiceAccounts,CA-Auditors,Auditor
+MER-PAM-ReconcileAccounts,CA-PAM-Admins,Manager
+MER-PAM-ReconcileAccounts,CA-Auditors,Auditor
